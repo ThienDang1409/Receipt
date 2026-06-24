@@ -108,8 +108,6 @@
         .page:nth-child(1) { z-index: 10; }
         .page:nth-child(2) { z-index: 9; }
         .page:nth-child(3) { z-index: 8; }
-        .page:nth-child(4) { z-index: 7; }
-        .page:nth-child(5) { z-index: 6; }
 
         .recipe-title {
             font-size: 1.3rem;
@@ -149,6 +147,31 @@
             font-weight: bold;
         }
 
+        .highlight-red {
+            background: #ffe0e0;
+            padding: 0 3px;
+            font-weight: bold;
+            color: #c0392b;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #e8a87c;
+            padding: 6px 10px;
+            margin: 6px 0;
+            line-height: 26px;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .price-box {
+            background: #e8f5e9;
+            border-left: 4px solid #2e7d32;
+            padding: 6px 10px;
+            margin: 6px 0;
+            line-height: 26px;
+            border-radius: 0 6px 6px 0;
+        }
+
         .ingredient-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -162,6 +185,11 @@
 
         .emoji-bullet {
             margin-right: 4px;
+        }
+
+        .step-label {
+            font-weight: bold;
+            color: #8b4513;
         }
     </style>
 </head>
@@ -204,15 +232,12 @@
             </div>
         </div>
 
-        <!-- Trang 2: Nguyên liệu & Xào tương -->
+        <!-- Trang 2: Nguyên liệu + Xào tương + Làm sốt -->
         <div class="page">
             <div class="front">
-                <div class="recipe-title">Nguyên liệu chuẩn thương mại</div>
+                <div class="recipe-title">Nguyên liệu & Xào tương</div>
                 <div class="recipe-content">
                     <strong>📦 Cho khoảng 10 phần</strong>
-
-                    <strong>Tương:</strong>
-                    • 200g Chunjang (tương đen gốc Hàn)
 
                     <strong>Thịt (500g):</strong>
                     • 70% nạc vai (350g)
@@ -224,32 +249,43 @@
                     • 300g bí ngòi
                     • 200g bắp cải
 
-                    <strong>Xào tương (bước cực kỳ quan trọng):</strong>
-                    200g Chunjang + 80ml dầu ăn
-                    Xào 2-3 phút, sau đó lọc dầu.
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
 
-                    ⚠️ Nếu không xào trước: tương sẽ bị đắng!
+                    <div class="step-label">🥘 XÀO TƯƠNG (bước cực kỳ quan trọng)</div>
+                    • 200g <strong>Chunjang</strong> (tương đen gốc Hàn)
+                    • 80ml <strong>dầu ăn</strong>
+
+                    <strong>Cách xào:</strong>
+                    Xào 2-3 phút, sau đó <span class="highlight-red">lọc dầu</span>.
+
+                    <div class="warning-box">
+                    ⚠️ <strong>Đây là bước cực kỳ quan trọng.</strong>
+                    Nếu không xào trước: <span class="highlight-red">tương sẽ bị đắng!</span>
+                    </div>
                 </div>
                 <div class="page-number">2</div>
             </div>
             <div class="back">
                 <div class="recipe-title">Làm sốt Jajangmyeon</div>
                 <div class="recipe-content">
-                    <strong>Bước 1 - Xào thịt & rau:</strong>
+                    <div class="step-label">Bước 1 - Xào thịt & rau:</div>
                     • Xào 500g thịt cho săn
-                    • Cho 1kg hành tây, 300g bí ngòi, 200g bắp cải
+                    • Cho: 1kg hành tây + 300g bí ngòi + 200g bắp cải
                     • Xào đến khi hành tây hơi caramel hóa
 
-                    <strong>Bước 2 - Thêm tương:</strong>
-                    • Cho 200g Chunjang đã xào vào
-                    • Thêm 1 lít nước dùng gà
-                    → Không dùng nước lọc nếu bán thương mại!
+                    <div class="step-label">Bước 2 - Thêm tương:</div>
+                    • Cho 200g <strong>Chunjang đã xào</strong> vào
+                    • Thêm 1 lít <strong>nước dùng gà</strong>
 
-                    <strong>Bước 3 - Nêm:</strong>
+                    <div class="warning-box">
+                    ⚠️ Không dùng nước lọc nếu bán thương mại!
+                    </div>
+
+                    <div class="step-label">Bước 3 - Nêm:</div>
                     • 20g đường
                     • 10g hạt nêm gà
 
-                    <strong>Bước 4 - Tạo độ sánh:</strong>
+                    <div class="step-label">Bước 4 - Tạo độ sánh:</div>
                     • 20g bột bắp + 80ml nước
                     • Hoà tan rồi cho từ từ vào nồi
                 </div>
@@ -257,27 +293,36 @@
             </div>
         </div>
 
-        <!-- Trang 3: Bí quyết Việt hóa & Giá bán -->
+        <!-- Trang 3: Công thức hợp khẩu vị Việt + Giá bán + Chiến lược bán hàng -->
         <div class="page">
             <div class="front">
-                <div class="recipe-title">Bí quyết hợp khẩu vị Việt</div>
+                <div class="recipe-title">Công thức hợp khẩu vị Việt</div>
                 <div class="recipe-content">
                     <strong>🇻🇳 Khách Việt thích ngọt hơn Hàn một chút.</strong>
 
-                    Mình thường chỉnh thêm:
-                    • Táo xay <strong>hoặc</strong> lê Hàn xay
-                    • Khoảng 100g / nồi
+                    Mình thường chỉnh:
+                    • Thêm <strong>táo xay</strong> hoặc <strong>lê Hàn xay</strong>
+                    • Khoảng <strong>100g / nồi</strong>
 
                     <strong>Kết quả:</strong>
                     ✅ Sốt đậm
                     ✅ Không gắt
                     ✅ Ngọt tự nhiên
 
-                    <strong>📊 Giá bán tham khảo:</strong>
-                    Một phần: 200g mì + 180g sốt
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
 
-                    <strong>Cost:</strong> 18k - 25k
+                    <div class="step-label">💰 GIÁ BÁN THAM KHẢO</div>
+
+                    <strong>Một phần:</strong>
+                    • 200g mì
+                    • 180g sốt
+
+                    <div class="price-box">
+                    <strong>Cost thường:</strong> 18k - 25k
+                    </div>
+                    <div class="price-box" style="border-left-color: #e8a87c; background: #fff3cd;">
                     <strong>Bán:</strong> 69k - 89k
+                    </div>
 
                     Lợi nhuận cực kỳ hấp dẫn!
                 </div>
@@ -286,20 +331,26 @@
             <div class="back">
                 <div class="recipe-title">Chiến lược bán hàng</div>
                 <div class="recipe-content">
-                    <strong>🚀 Mình sẽ không bán Jajangmyeon đơn lẻ.</strong>
+                    <strong>🚀 Nếu là quán của bạn,</strong>
+                    mình sẽ không bán Jajangmyeon đơn lẻ.
+                    Mình sẽ bán:
 
+                    <div class="price-box" style="border-left-color: #e8a87c; background: #fff3cd;">
                     <strong>Jajangmyeon Signature - 89k</strong>
                     Mì tương đen
                     + Trứng lòng đào
                     + Thịt xá xíu Hàn
+                    </div>
 
+                    <div class="price-box" style="border-left-color: #e8a87c; background: #fff3cd;">
                     <strong>Combo quốc dân - 129k</strong>
                     Jajangmyeon
                     + Gà rán Hàn 2 miếng
                     + Coca
+                    </div>
 
-                    <strong>💡 Tại sao combo bán mạnh trên app?</strong>
-                    Khách có cảm giác "đủ bữa" hơn ramen.
+                    <strong>💡 Đây là combo bán rất mạnh trên app</strong>
+                    vì khách có cảm giác <span class="highlight">"đủ bữa"</span> hơn ramen.
 
                     Thực tế: nhiều quán Hàn doanh thu app đến từ mì tương đen và cơm hơn là ramen vì món ít bị giảm chất lượng khi giao hàng.
                 </div>
