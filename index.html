@@ -233,6 +233,21 @@
             font-weight: bold;
             color: #2e7d32;
         }
+
+        .mini-grid {
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 1px 8px;
+            margin: 3px 0;
+        }
+        .mini-grid .label {
+            font-weight: bold;
+            color: #555;
+        }
+
+        .recipe-content strong {
+            color: #333;
+        }
     </style>
 </head>
 <body>
@@ -400,122 +415,146 @@
             </div>
         </div>
 
-        <!-- Trang 4: Bắt đầu Bibimbap - Tại sao + Cơm & Rau -->
+        <!-- Trang 4: Bibimbap - Tại sao + Cơm + Trứng + Thịt bò Bulgogi -->
         <div class="page">
             <div class="front">
                 <div class="recipe-title green">Bibimbap - Tại sao?</div>
                 <div class="recipe-content">
-                    <strong>🍚 Cơm trộn Hàn Quốc (Bibimbap)</strong>
-                    Đây là một trong những món mình đánh giá rất cao cho quán mới vì:
+                    <strong>🍚 Mình sẽ làm phiên bản thương mại dễ bán hơn.</strong>
 
-                    ✓ Cost thấp
-                    ✓ Làm trước được nhiều nguyên liệu
-                    ✓ Bán tại quán tốt
-                    ✓ Bán app cực tốt
-                    ✓ Khách nữ thích
-                    ✓ Khách văn phòng thích
+                    Đây là món đánh giá rất cao cho quán mới vì:
+                    ✓ Cost thấp ✓ Làm trước được nhiều
+                    ✓ Bán tại quán & app tốt
+                    ✓ Khách nữ & văn phòng thích
 
                     <div class="tip-box">
-                    💡 Thậm chí nhiều quán Hàn doanh thu Bibimbap còn ổn định hơn ramen.
+                    💡 Nhiều quán Hàn doanh thu Bibimbap ổn định hơn ramen.
                     </div>
 
-                    <strong>Bibimbap ngon nằm ở đâu?</strong>
-                    90% không nằm ở cơm.
-
-                    Mà nằm ở:
-                    1️⃣ <strong>Sốt</strong>
-                    2️⃣ <strong>Rau chuẩn bị</strong>
-                    3️⃣ <strong>Dầu mè</strong>
+                    <strong>Bibimbap ngon nằm ở:</strong>
+                    1️⃣ Sốt 2️⃣ Rau 3️⃣ Dầu mè
 
                     <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
 
                     <div class="step-label green">Cơm</div>
-                    Không dùng cơm quá khô.
-                    Mình thường dùng:
-                    • Gạo Nhật 70%
-                    • Gạo ST25 30%
-                    → Cơm dẻo nhưng không quá dính.
+                    <div class="mini-grid">
+                        <span class="label">Gạo:</span><span>70% gạo Nhật + 30% ST25</span>
+                        <span class="label">Tỷ lệ:</span><span>1kg gạo : 1.15 lít nước</span>
+                    </div>
 
-                    <div class="step-label green">Rau</div>
-                    Mỗi phần: Cà rốt, Cải bó xôi, Giá đỗ, Nấm, Dưa leo
+                    <div class="step-label green">Trứng lòng đào</div>
+                    Nước sôi → 6 phút 30 giây → ngâm đá.
+
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
+
+                    <div class="step-label green">Bibimbap bò Bulgogi (10 phần)</div>
+                    <strong>1. Thịt bò Bulgogi</strong>
+                    • 1kg nạm bò hoặc ba chỉ bò
+                    • 100g lê Hàn xay
+                    • 30g tỏi băm
+                    • 50ml nước tương
+                    • 20ml dầu mè
+                    • 30g đường nâu
+                    • 20ml mirin
+                    • 1 củ hành tây thái lát
+
+                    <strong>Ướp:</strong> tối thiểu 4 giờ, tốt nhất qua đêm.
+
+                    <strong>Xào:</strong> Lửa lớn. Xào thịt trước, sau đó cho hành tây.
+                    <span class="highlight-red">Không xào quá lâu.</span>
+                </div>
+                <div class="page-number">6</div>
+            </div>
+            <div class="back">
+                <div class="recipe-title green">Rau Bibimbap (10 phần)</div>
+                <div class="recipe-content">
+                    <strong>2. Rau Bibimbap</strong>
+
+                    <div class="step-label green">Cải bó xôi</div>
+                    • 500g cải bó xôi
+                    • Trụng <strong>30 giây</strong>, vắt khô
+                    • Nêm: 5ml dầu mè + 2g muối + 1g tỏi
+
+                    <div class="step-label green">Giá đỗ</div>
+                    • 500g giá
+                    • Trụng <strong>1 phút</strong>
+                    • Nêm tương tự cải bó xôi
+
+                    <div class="step-label green">Cà rốt</div>
+                    • 300g cà rốt, cắt sợi
+                    • Xào: dầu mè + muối
+
+                    <div class="step-label green">Nấm</div>
+                    • 300g nấm đông cô hoặc nấm đùi gà
+                    • Xào: tỏi + nước tương
 
                     <div class="warning-box">
                     ⚠️ <strong>Quan trọng:</strong> Mỗi loại rau phải nêm riêng.
                     Đây là bí quyết nhiều quán bỏ qua!
                     </div>
-                </div>
-                <div class="page-number">6</div>
-            </div>
-            <div class="back">
-                <div class="recipe-title green">Thịt bò & Sốt Bibimbap</div>
-                <div class="recipe-content">
-                    <div class="step-label green">Thịt bò</div>
-                    <strong>Ướp:</strong>
-                    • Nước tương
-                    • Tỏi
-                    • Mật ong
-                    • Lê xay
-                    • Dầu mè
-
-                    <div class="warning-box">
-                    ⚠️ Tối thiểu <strong>4 tiếng</strong>.
-                    </div>
 
                     <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
 
-                    <div class="step-label green">Phần quan trọng nhất: sốt Bibimbap</div>
-                    <strong>Công thức dễ bán tại Việt Nam:</strong>
+                    <div class="step-label green">3. Sốt Bibimbap — phần quyết định</div>
+                    • 150g Gochujang
+                    • 30g mật ong
+                    • 15g đường
+                    • 20ml nước tương
+                    • 20ml dầu mè
+                    • 15ml giấm táo
+                    • 10g tỏi băm
+                    • 20ml nước lọc
 
-                    <div class="ingredient-grid">
-                        <span>• 100g Gochujang</span>
-                        <span>• 20g mật ong</span>
-                        <span>• 10g đường</span>
-                        <span>• 20ml nước tương</span>
-                        <span>• 10ml dầu mè</span>
-                        <span>• 10ml giấm táo</span>
-                        <span>• 1 tép tỏi băm</span>
-                    </div>
-
-                    <div class="tip-box">
-                    💡 Khách Việt thường thích ngọt hơn Hàn Quốc một chút, nên có thể <strong>tăng mật ong</strong>.
-                    </div>
+                    Khuấy đều. Để ít nhất <strong>2 giờ</strong>.
                 </div>
                 <div class="page-number">7</div>
             </div>
         </div>
 
-        <!-- Trang 5: Topping + Cost + Chiến lược bán hàng Bibimbap -->
+        <!-- Trang 5: Lắp tô + Cost + Volcano + Chiến lược -->
         <div class="page">
             <div class="front">
-                <div class="recipe-title green">Topping & Giá cost</div>
+                <div class="recipe-title green">Lắp 1 tô & Cost</div>
                 <div class="recipe-content">
-                    <div class="step-label green">Topping nên có</div>
-                    <strong>Signature</strong>
-                    • Bò Bulgogi
-                    • Gà
-                    • Gà sốt cay Hàn
-                    • Heo
-                    • Heo cay Gochujang
-                    • Trứng lòng đào
-
-                    <div class="tip-box">
-                    💡 Giá trị cảm nhận tăng rất nhiều khi có topping đa dạng.
+                    <div class="step-label green">Lắp 1 tô Bibimbap</div>
+                    <div class="mini-grid">
+                        <span class="label">Cơm:</span><span>220g</span>
+                        <span class="label">Bò:</span><span>80g</span>
+                        <span class="label">Cải bó xôi:</span><span>40g</span>
+                        <span class="label">Giá:</span><span>40g</span>
+                        <span class="label">Cà rốt:</span><span>30g</span>
+                        <span class="label">Nấm:</span><span>30g</span>
+                        <span class="label">Trứng:</span><span>1 lòng đào</span>
+                        <span class="label">Sốt:</span><span>25g</span>
                     </div>
 
                     <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
 
-                    <div class="step-label green">Cost một tô Bibimbap bò</div>
+                    <div class="step-label green">Cost thực tế</div>
                     <table class="cost-table">
                         <tr><td>Cơm</td><td>3k</td></tr>
+                        <tr><td>Bò</td><td>15k</td></tr>
                         <tr><td>Rau</td><td>5k</td></tr>
-                        <tr><td>Bò</td><td>12-15k</td></tr>
                         <tr><td>Trứng</td><td>3k</td></tr>
                         <tr><td>Sốt</td><td>2k</td></tr>
-                        <tr class="total"><td>Tổng</td><td>25-30k</td></tr>
+                        <tr><td>Phô mai</td><td>4k</td></tr>
+                        <tr class="total"><td>Tổng</td><td>32k</td></tr>
                     </table>
 
                     <div class="price-box">
-                    <strong>Bán:</strong> 79k - 99k
+                    <strong>Giá bán:</strong> 89k - 99k
+                    </div>
+                    <div class="tip-box">
+                    💡 Food cost khoảng <strong>32-36%</strong> — rất ổn cho quán mới.
+                    </div>
+
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
+
+                    <div class="step-label green">🔥 Phiên bản bán cực mạnh ở Việt Nam</div>
+                    <div class="price-box" style="border-left-color: #e53935; background: #ffebee;">
+                    <strong>Volcano Bibimbap</strong>
+                    Thêm <strong>30g mozzarella</strong>, khò lửa.
+                    Lên hình rất đẹp!
                     </div>
                 </div>
                 <div class="page-number">8</div>
@@ -541,13 +580,11 @@
 
                     <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
 
-                    <div class="step-label green">🔥 Món signature cực hợp với quán của bạn</div>
+                    <div class="step-label green">🔥 Volcano Bibimbap - Signature cực hợp</div>
+                    Cơm trộn + Bò Bulgogi + Trứng lòng đào + Phô mai khò
+
                     <div class="price-box" style="border-left-color: #e53935; background: #ffebee;">
                     <strong>Volcano Bibimbap - 99k</strong>
-                    Cơm trộn
-                    + Bò Bulgogi
-                    + Trứng lòng đào
-                    + Phô mai khò
                     </div>
 
                     <div class="tip-box">
