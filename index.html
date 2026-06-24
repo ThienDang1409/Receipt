@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Sổ Tay Công Thức Jajangmyeon</title>
+    <title>Sổ Tay Công Thức Jajangmyeon & Bibimbap</title>
     <style>
         * {
             box-sizing: border-box;
@@ -108,6 +108,8 @@
         .page:nth-child(1) { z-index: 10; }
         .page:nth-child(2) { z-index: 9; }
         .page:nth-child(3) { z-index: 8; }
+        .page:nth-child(4) { z-index: 7; }
+        .page:nth-child(5) { z-index: 6; }
 
         .recipe-title {
             font-size: 1.3rem;
@@ -122,6 +124,11 @@
         .recipe-title.dark {
             color: #d4a373;
             border-bottom-color: #d4a373;
+        }
+
+        .recipe-title.green {
+            color: #2e7d32;
+            border-bottom-color: #2e7d32;
         }
 
         .recipe-content {
@@ -172,6 +179,15 @@
             border-radius: 0 6px 6px 0;
         }
 
+        .tip-box {
+            background: #e3f2fd;
+            border-left: 4px solid #1565c0;
+            padding: 6px 10px;
+            margin: 6px 0;
+            line-height: 26px;
+            border-radius: 0 6px 6px 0;
+        }
+
         .ingredient-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -191,6 +207,32 @@
             font-weight: bold;
             color: #8b4513;
         }
+
+        .step-label.green {
+            color: #2e7d32;
+        }
+
+        .cost-table {
+            width: 100%;
+            margin: 6px 0;
+            border-collapse: collapse;
+            line-height: 24px;
+            font-size: 0.85rem;
+        }
+        .cost-table td {
+            padding: 2px 8px;
+            border-bottom: 1px solid #ddd;
+        }
+        .cost-table td:last-child {
+            text-align: right;
+            font-weight: bold;
+        }
+        .cost-table tr.total td {
+            border-top: 2px solid #2e7d32;
+            border-bottom: none;
+            font-weight: bold;
+            color: #2e7d32;
+        }
     </style>
 </head>
 <body>
@@ -200,8 +242,8 @@
         <!-- Trang bìa -->
         <div class="page cover">
             <div class="front">
-                <h1>CÔNG THỨC<br>JAJANGMYEON</h1>
-                <p class="subtitle">Mì tương đen Hàn Quốc</p>
+                <h1>CÔNG THỨC<br>JAJANGMYEON<br>& BIBIMBAP</h1>
+                <p class="subtitle">Mì tương đen & Cơm trộn Hàn Quốc</p>
                 <p style="margin-top: 20px; font-size: 0.85rem; opacity: 0.7;">Vuốt hoặc nhấn để lật trang</p>
             </div>
             <div class="back">
@@ -355,6 +397,164 @@
                     Thực tế: nhiều quán Hàn doanh thu app đến từ mì tương đen và cơm hơn là ramen vì món ít bị giảm chất lượng khi giao hàng.
                 </div>
                 <div class="page-number">5</div>
+            </div>
+        </div>
+
+        <!-- Trang 4: Bắt đầu Bibimbap - Tại sao + Cơm & Rau -->
+        <div class="page">
+            <div class="front">
+                <div class="recipe-title green">Bibimbap - Tại sao?</div>
+                <div class="recipe-content">
+                    <strong>🍚 Cơm trộn Hàn Quốc (Bibimbap)</strong>
+                    Đây là một trong những món mình đánh giá rất cao cho quán mới vì:
+
+                    ✓ Cost thấp
+                    ✓ Làm trước được nhiều nguyên liệu
+                    ✓ Bán tại quán tốt
+                    ✓ Bán app cực tốt
+                    ✓ Khách nữ thích
+                    ✓ Khách văn phòng thích
+
+                    <div class="tip-box">
+                    💡 Thậm chí nhiều quán Hàn doanh thu Bibimbap còn ổn định hơn ramen.
+                    </div>
+
+                    <strong>Bibimbap ngon nằm ở đâu?</strong>
+                    90% không nằm ở cơm.
+
+                    Mà nằm ở:
+                    1️⃣ <strong>Sốt</strong>
+                    2️⃣ <strong>Rau chuẩn bị</strong>
+                    3️⃣ <strong>Dầu mè</strong>
+
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
+
+                    <div class="step-label green">Cơm</div>
+                    Không dùng cơm quá khô.
+                    Mình thường dùng:
+                    • Gạo Nhật 70%
+                    • Gạo ST25 30%
+                    → Cơm dẻo nhưng không quá dính.
+
+                    <div class="step-label green">Rau</div>
+                    Mỗi phần: Cà rốt, Cải bó xôi, Giá đỗ, Nấm, Dưa leo
+
+                    <div class="warning-box">
+                    ⚠️ <strong>Quan trọng:</strong> Mỗi loại rau phải nêm riêng.
+                    Đây là bí quyết nhiều quán bỏ qua!
+                    </div>
+                </div>
+                <div class="page-number">6</div>
+            </div>
+            <div class="back">
+                <div class="recipe-title green">Thịt bò & Sốt Bibimbap</div>
+                <div class="recipe-content">
+                    <div class="step-label green">Thịt bò</div>
+                    <strong>Ướp:</strong>
+                    • Nước tương
+                    • Tỏi
+                    • Mật ong
+                    • Lê xay
+                    • Dầu mè
+
+                    <div class="warning-box">
+                    ⚠️ Tối thiểu <strong>4 tiếng</strong>.
+                    </div>
+
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
+
+                    <div class="step-label green">Phần quan trọng nhất: sốt Bibimbap</div>
+                    <strong>Công thức dễ bán tại Việt Nam:</strong>
+
+                    <div class="ingredient-grid">
+                        <span>• 100g Gochujang</span>
+                        <span>• 20g mật ong</span>
+                        <span>• 10g đường</span>
+                        <span>• 20ml nước tương</span>
+                        <span>• 10ml dầu mè</span>
+                        <span>• 10ml giấm táo</span>
+                        <span>• 1 tép tỏi băm</span>
+                    </div>
+
+                    <div class="tip-box">
+                    💡 Khách Việt thường thích ngọt hơn Hàn Quốc một chút, nên có thể <strong>tăng mật ong</strong>.
+                    </div>
+                </div>
+                <div class="page-number">7</div>
+            </div>
+        </div>
+
+        <!-- Trang 5: Topping + Cost + Chiến lược bán hàng Bibimbap -->
+        <div class="page">
+            <div class="front">
+                <div class="recipe-title green">Topping & Giá cost</div>
+                <div class="recipe-content">
+                    <div class="step-label green">Topping nên có</div>
+                    <strong>Signature</strong>
+                    • Bò Bulgogi
+                    • Gà
+                    • Gà sốt cay Hàn
+                    • Heo
+                    • Heo cay Gochujang
+                    • Trứng lòng đào
+
+                    <div class="tip-box">
+                    💡 Giá trị cảm nhận tăng rất nhiều khi có topping đa dạng.
+                    </div>
+
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
+
+                    <div class="step-label green">Cost một tô Bibimbap bò</div>
+                    <table class="cost-table">
+                        <tr><td>Cơm</td><td>3k</td></tr>
+                        <tr><td>Rau</td><td>5k</td></tr>
+                        <tr><td>Bò</td><td>12-15k</td></tr>
+                        <tr><td>Trứng</td><td>3k</td></tr>
+                        <tr><td>Sốt</td><td>2k</td></tr>
+                        <tr class="total"><td>Tổng</td><td>25-30k</td></tr>
+                    </table>
+
+                    <div class="price-box">
+                    <strong>Bán:</strong> 79k - 99k
+                    </div>
+                </div>
+                <div class="page-number">8</div>
+            </div>
+            <div class="back">
+                <div class="recipe-title green">Chiến lược bán hàng Bibimbap</div>
+                <div class="recipe-content">
+                    <strong>🚀 Nếu là quán Hàn-Nhật của bạn,</strong>
+                    mình sẽ không bán 10 loại cơm trộn.
+                    Chỉ bán:
+
+                    <div class="price-box" style="border-left-color: #e8a87c; background: #fff3cd;">
+                    <strong>1. Bibimbap Bò Bulgogi - 89k</strong>
+                    </div>
+
+                    <div class="price-box" style="border-left-color: #e8a87c; background: #fff3cd;">
+                    <strong>2. Spicy Chicken Bibimbap - 79k</strong>
+                    </div>
+
+                    <div class="price-box" style="border-left-color: #e8a87c; background: #fff3cd;">
+                    <strong>3. Salmon Bibimbap - 119k</strong>
+                    </div>
+
+                    <hr style="margin: 6px 0; border: 0; border-top: 1px dashed #ccc;">
+
+                    <div class="step-label green">🔥 Món signature cực hợp với quán của bạn</div>
+                    <div class="price-box" style="border-left-color: #e53935; background: #ffebee;">
+                    <strong>Volcano Bibimbap - 99k</strong>
+                    Cơm trộn
+                    + Bò Bulgogi
+                    + Trứng lòng đào
+                    + Phô mai khò
+                    </div>
+
+                    <div class="tip-box">
+                    💡 Món này lên hình Facebook/TikTok đẹp hơn nhiều, bán cho khách Việt dễ hơn Bibimbap truyền thống, trong khi cost chỉ tăng thêm khoảng 5–7k. Đây là dạng món signature rất đáng cân nhắc nếu bạn đang xây thương hiệu mới từ con số 0.
+                    </div>
+                </div>
+                <div class="page-number">9</div>
             </div>
         </div>
 
